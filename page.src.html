@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Quoin Sans specimen</title>
+<meta name="description" content="Type specimen for Quoin Sans, a corporate variable typeface that is round on one diagonal and square on the other. Drag the Turn slider to go from quiet to loud, type in the testing box, switch on trend arrows, inspect every glyph and copy the CSS. Vermilion, cobalt, yellow and black poster colours with large animated letters. Also: font preview, type tester.">
+<meta name="viewport" content="width=device-width">
+<style>
+@property --t{syntax:'<number>';inherits:true;initial-value:50}
+@font-face{font-family:"Quoin Sans";src:url(data:font/woff2;base64,@@FONT@@) format("woff2");font-weight:300 800}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#111,#f4f4f2);--mute:light-dark(#5c5c5a,#a9a9a5);--line:light-dark(#111,#55554f);--hot:#ff5126;--soft:light-dark(#ececea,#1f1f1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Quoin Sans",Arial,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+section>*,header>*{max-width:1240px;margin-inline:auto}
+h1,h2{font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0 auto 16px;font-size:clamp(32px,4.4vw,52px)}
+p{max-width:62ch;margin:0}
+header{background:var(--hot);color:#111;padding-block:clamp(24px,3vw,44px) 0;overflow:hidden}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;align-items:start}
+.top h1{margin:0}.top p{max-width:40ch}
+.big{display:flex;justify-content:space-between;font-size:min(33vw,430px);line-height:.86;padding:.12em 0 .1em;letter-spacing:0;user-select:none;cursor:default}
+.big{--t:100}.big span{font-weight:700;font-variation-settings:"TURN" var(--t);animation:w 5.2s ease-in-out infinite;animation-delay:calc(var(--i)*-.5s)}
+.held span{animation:none;--t:inherit}
+@keyframes w{0%,12%{--t:0;font-weight:500}55%,70%{--t:100;font-weight:800}100%{--t:0;font-weight:500}}
+.dial{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding-bottom:20px;font-weight:600}
+.dial input{appearance:none;background:linear-gradient(#111,#111) center/100% 4px no-repeat}
+.dial input::-webkit-slider-thumb{appearance:none;width:44px;height:44px;background:#111;border-radius:22px 0 22px 0;cursor:grab}
+.dial input::-moz-range-thumb{width:44px;height:44px;border:0;background:#111;border-radius:22px 0 22px 0;cursor:grab}
+.loud,h1,h2{font-variation-settings:"TURN" 100}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px 28px;padding-top:20px}
+label{display:block;font-size:15px}label output{float:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--hot)}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px}.chk input{width:22px;height:22px;accent-color:var(--hot)}
+textarea{display:block;width:100%;border:0;background:none;color:inherit;resize:none;overflow:hidden;font-family:inherit;line-height:1.08;padding:clamp(18px,3vw,36px);min-height:220px;outline:0}
+textarea::placeholder{color:inherit;opacity:.5}
+.box{border:2px solid var(--line);border-radius:32px 0 0 0;background:var(--bg);overflow:hidden;cursor:text;transition:background .3s,color .3s,border-color .2s}
+.box:focus-within{border-color:var(--hot);box-shadow:0 0 0 2px var(--hot)}
+.box[data-c=black]{background:#111;color:#fff}.box[data-c=red]{background:var(--hot);color:#111}.box[data-c=paper]{background:#fff;color:#111}
+.foot{display:flex;justify-content:space-between;align-items:center;padding:0 10px 6px clamp(18px,3vw,36px);font-size:15px}
+.foot button,.bar button{font:500 16px "Quoin Sans",Arial,sans-serif;min-height:44px;padding:0 16px;border:0;background:none;color:inherit;cursor:pointer}
+.foot button:hover{text-decoration:underline}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-block:20px 14px}
+.bar button{background:var(--soft);border-radius:12px 0 0 0;transition:background .2s,color .2s}.bar button:hover{background:var(--hot);color:#111}
+select{display:block;width:100%;height:44px;margin-top:4px;font:400 16px "Quoin Sans",Arial,sans-serif;color:var(--ink);background:var(--soft);border:0;padding:0 10px}
+:focus-visible{outline:3px solid var(--hot)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:32px 64px;align-items:center}
+.ink{background:#111;color:#fff}
+.rule{position:relative;max-width:460px;width:100%;margin:auto;text-align:center}
+.rule span{display:block;font-size:clamp(300px,42vw,470px);line-height:.72;padding-bottom:.17em;font-weight:700;font-variation-settings:"TURN" var(--t);animation:o 5s ease-in-out infinite}
+@keyframes o{0%,10%{--t:0}50%,75%{--t:100}100%{--t:0}}
+.rule{--t:100}.rule i{position:absolute;font-style:normal;font-size:16px;font-weight:600;padding:7px 14px;background:#ffd23e;color:#111}.rule .c{background:var(--hot);border-radius:16px 0 16px 0}
+.tiles{display:grid;grid-template-columns:repeat(8,1fr)}
+.tiles b{display:grid;place-items:center;aspect-ratio:1;font-size:min(9vw,150px);line-height:1;font-weight:700;border-radius:38% 0 38% 0;transition:border-radius .5s,font-weight .5s}
+.tiles b:hover{border-radius:0 38% 0 38%;font-weight:300}
+@media(max-width:640px){.tiles{grid-template-columns:repeat(4,1fr)}.tiles b{font-size:17vw}}
+.wts div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:8px 0;font-size:clamp(30px,6.2vw,76px);line-height:1.15;letter-spacing:-.015em;font-variation-settings:"TURN" 100;transition:padding .35s,color .35s}
+.wts div:hover{padding-left:24px;color:var(--hot)}.wts small{font-size:16px;font-weight:400;letter-spacing:0;font-variation-settings:normal;color:var(--mute);white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:clamp(15px,1.7vw,19px)}
+td,th{text-align:right;padding:11px 0 11px 10px;border-bottom:1px solid var(--line);font-weight:400}
+td:first-child,th:first-child{text-align:left;padding-left:0}thead th{font-weight:600;border-bottom-width:2px}tfoot td{font-weight:700;border:0}
+.hot input{accent-color:#111}#tb.on{font-feature-settings:"ss02"}.hot{background:var(--hot);color:#111}.hot *{--line:#111}
+.gl{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:32px;align-items:start}
+.view{position:sticky;top:16px;background:var(--hot);color:#111;padding:14px 18px;font-size:15px}
+.view b{display:block;font-size:210px;line-height:1.2;font-weight:500;text-align:center;font-variant-ligatures:none}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:1px}
+#grid button{font:400 25px/1 "Quoin Sans";height:52px;border:0;background:var(--soft);color:inherit;padding:0;cursor:pointer;transition:background .2s,font-weight .25s}
+#grid button:hover,#grid button[aria-pressed=true]{background:var(--hot);color:#111;font-weight:700}
+pre{overflow-x:auto;font-size:15px;line-height:1.5;margin:0;background:#242424;padding:18px}
+.copy{font:600 16px "Quoin Sans";min-height:44px;padding:0 20px;border:0;border-radius:14px 0 0 0;background:var(--hot);color:#111;margin-top:14px;cursor:pointer}
+@media(max-width:640px){.gl{grid-template-columns:1fr}.view{position:static}.view b{font-size:150px}.big span:nth-child(4){display:none}.big{font-size:42vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="top"><h1>Quoin Sans</h1><p>Round on one diagonal, square on the other. Set it quiet for reports or loud for headlines.</p></div>
+<div class="big" aria-hidden="true"><span style="--i:0">G</span><span style="--i:1">o</span><span style="--i:2">e</span><span style="--i:3">2</span></div>
+<label class="dial" for="ht"><span>Quiet</span><input type="range" id="ht" min="0" max="100" value="100" aria-label="Turn axis"><span>Loud</span></label></header>
+
+<section id="test"><h2>Test the font</h2><p>Click in the box and type anything.</p>
+<div class="bar" id="pre" role="group" aria-label="Sample texts"></div>
+<div class="box" id="box"><textarea id="txt" aria-label="Type here to test the font" placeholder="Type here" spellcheck="false" rows="1">Annual results, plainly stated</textarea><div class="foot"><span id="cnt"></span><span><button id="clr">Clear</button><button id="rst">Reset</button></span></div></div>
+<div class="ctl"><label>Weight <output id="ow"></output><input type="range" id="wt" min="300" max="800" value="600"></label>
+<label>Turn <output id="on"></output><input type="range" id="tn" min="0" max="100" value="100"></label>
+<label>Size <output id="os"></output><input type="range" id="sz" min="16" max="160" value="84"></label>
+<label>Spacing <output id="ot"></output><input type="range" id="tr" min="-50" max="100" value="-15"></label>
+<label class="chk"><input type="checkbox" id="alt">Single-storey a</label>
+<label class="chk"><input type="checkbox" id="trn">Trend arrows (+5 becomes an arrow)</label>
+<label for="al">Alignment<select id="al"><option value="left">Left<option value="center">Centre<option value="right">Right</select></label>
+<label for="co">Colours<select id="co"><option value="page">Page<option value="black">White on black<option value="red">Black on vermilion<option value="paper">Black on white</select></label></div></section>
+
+<section class="ink"><div class="two"><div><h2>One rule, every letter</h2><p>A quoin is the cut stone at the corner of a building. Each curve here follows the same cut: round at top left and bottom right, square at the other two corners. The full stop follows it too. At Turn 0 the letters are close to a plain sans. At 100 the cut takes over.</p></div>
+<div class="rule" role="img" aria-label="The letter o, with its round corners marked at top left and bottom right and its square corners at top right and bottom left"><span>o</span><i class="c" style="left:0;top:0">round</i><i style="right:0;top:0">square</i><i style="left:0;bottom:0">square</i><i class="c" style="right:0;bottom:0">round</i></div></div></section>
+<div class="tiles loud" id="tiles" aria-hidden="true"></div>
+
+<section><h2>Six weights</h2><div class="wts" id="wts"></div></section>
+
+<section class="hot"><div class="two"><div><h2>Figures that say which way</h2><p>Switch on trend arrows and a plus or minus before a number becomes an arrow. Ranges such as 10-20 are left alone, and the underlying text stays + and −. All ten digits share one width, so columns line up. Capital I, lowercase l and the figure 1 have different shapes: <b style="font-weight:600">I l 1</b>. So do <b style="font-weight:600">O</b> and <b style="font-weight:600">0</b>.</p><label class="chk"><input type="checkbox" id="tt" checked>Trend arrows</label></div>
+<div><table id="tb"><thead><tr><th>Region<th>2025<th>2026<th>Change</thead><tbody><tr><td>Northern Europe<td>€1,184,210<td>€1,311,907<td>+10.8%<tr><td>Iberia<td>€742,655<td>€808,111<td>+8.8%<tr><td>Central Europe<td>€967,301<td>€941,774<td>−2.6%</tbody><tfoot><tr><td>Total<td>€2,894,166<td>€3,061,792<td>+5.8%</tfoot></table><p style="font-size:14px;margin-top:8px">Sample figures</p></div></div></section>
+
+<section><h2>Every character</h2><div class="gl"><div class="view"><b id="vb">&amp;</b><span id="vn"></span></div><div id="grid"></div></div></section>
+
+<section class="ink"><div class="two"><div><h2>Use it on a site</h2><p>The variable file covers weights 300 to 800 and Turn 0 to 100. Typing -&gt; gives an arrow. Turn on <span style="white-space:nowrap">ss01</span> for the single-storey a and ss02 for trend arrows.</p><button class="copy" id="cp">Copy CSS</button></div>
+<pre id="css">@font-face {
+  font-family: "Quoin Sans";
+  src: url("QuoinSans-Variable.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
+body { font-family: "Quoin Sans", Arial, sans-serif; }
+h1 { font-variation-settings: "TURN" 100; }
+.trend { font-feature-settings: "ss02"; }</pre></div></section>
+<script>{
+const $=i=>document.getElementById(i),T=$('txt');
+const draw=()=>{const s=T.style;s.fontWeight=$('wt').value;s.fontSize=`min(${$('sz').value}px,${Math.max(16,$('sz').value/6.4)}vw)`;s.letterSpacing=$('tr').value/1000+'em';s.fontFeatureSettings=['"calt"',$('alt').checked&&'"ss01"',$('trn').checked&&'"ss02"'].filter(Boolean).join(',');s.fontVariationSettings=`"TURN" ${$('tn').value}`;$('on').textContent=$('tn').value;
+$('ow').textContent=$('wt').value;$('os').textContent=$('sz').value+' px';$('ot').textContent=$('tr').value/1000+' em';s.textAlign=$('al').value;$('box').dataset.c=$('co').value;const n=[...T.value].length;$('cnt').textContent=n+(n==1?' character':' characters');s.height='auto';s.height=T.scrollHeight+'px'};
+const set=o=>{for(const k in o){const e=$(k);if(e.type=='checkbox')e.checked=o[k];else e.value=o[k];e.dispatchEvent(new Event('input',{bubbles:true}))}};
+for(const i of['txt','wt','sz','tr','alt','al','co','tn','trn'])$(i).addEventListener('input',draw);
+addEventListener('resize',draw);document.fonts.ready.then(draw);draw();
+const P={Headline:{txt:'Annual results, plainly stated',wt:600,sz:84,tr:-15,tn:100,trn:false},Paragraph:{txt:'The board approved the annual budget on Tuesday. Costs held steady, and every region finished ahead of plan. Questions go to the finance team before the next review.',wt:400,sz:24,tr:0,tn:30},Numbers:{txt:'$1,284,650.00\n€   97,315.48\n+18.4%  −2.6%  ½',wt:500,sz:72,tr:0,tn:50,trn:true},Alphabet:{txt:'ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789',wt:400,sz:60,tr:0,tn:100},Accents:{txt:'Żółć, Größe, Çalışma, garçon, mañana, Ångström, Příliš',wt:500,sz:64,tr:0,tn:100}};
+for(const k in P){const b=document.createElement('button');b.textContent=k;b.onclick=()=>set(P[k]);$('pre').append(b)}
+$('clr').onclick=()=>{set({txt:''});T.focus()};
+$('rst').onclick=()=>set({...P.Headline,alt:false,al:'left',co:'page'});
+$('box').addEventListener('click',e=>{if(!e.target.closest('button'))T.focus()});
+$('wts').innerHTML=[['Light',300],['Regular',400],['Medium',500],['SemiBold',600],['Bold',700],['ExtraBold',800]].map(([n,w])=>`<div style="font-weight:${w}">Shared ground<small>${n} ${w}</small></div>`).join('');
+$('ht').addEventListener('input',e=>{const b=document.querySelector('.big');b.classList.add('held');b.style.setProperty('--t',e.target.value)});
+const tog=()=>$('tb').classList.toggle('on',$('tt').checked);$('tt').addEventListener('input',tog);tog();
+$('tiles').innerHTML=[['a','#1f3fff','#fff'],['&amp;','#ffd23e','#111'],['5','#ff8fb8','#111'],['S','#111','#fff'],['%','#ff5126','#111'],['g','#ececea','#111'],['Q','#ffd23e','#1f3fff'],['?','#1f3fff','#ffd23e']].map(([c,b,f])=>`<b style="background:${b};color:${f}">${c}</b>`).join('');
+const C=@@CHARS@@,show=b=>{const p=$('grid').querySelector('[aria-pressed=true]');if(p)p.setAttribute('aria-pressed','false');b.setAttribute('aria-pressed','true');$('vb').textContent=b.textContent;$('vn').textContent='U+'+b.textContent.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')};
+for(const c of C){const b=document.createElement('button');b.textContent=c;b.setAttribute('aria-pressed','false');$('grid').append(b);if(c=='&')show(b)}
+$('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b)});
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('css').textContent);$('cp').textContent='Copied'}catch{getSelection().selectAllChildren($('css'));$('cp').textContent='Selected, press Ctrl+C'}setTimeout(()=>$('cp').textContent='Copy CSS',1800)};
+}</script>
+</body></html>
