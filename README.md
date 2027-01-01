@@ -58,3 +58,7 @@ python3 page.py
 ```
 
 The last command rebuilds `specimen.html`, a page for testing the font. Open it in a browser.
+
+## License
+
+The fonts are licensed under the [SIL Open Font License 1.1](OFL.txt). You can use, change and share them, including in commercial work. You can't sell the font files on their own, and modified versions must keep this license.

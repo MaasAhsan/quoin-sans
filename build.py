@@ -704,6 +704,9 @@ def master(v, style, u=.5):
     i.versionMajor, i.versionMinor = 1, 0; i.openTypeOS2Type = []
     i.openTypeHheaAscender = i.openTypeOS2TypoAscender = 960; i.openTypeHheaDescender = i.openTypeOS2TypoDescender = -240; i.openTypeHheaLineGap = i.openTypeOS2TypoLineGap = 0
     i.openTypeOS2WinAscent, i.openTypeOS2WinDescent = 1000, 260; i.openTypeOS2Selection = [7]; i.openTypeOS2VendorID = "NONE"
+    i.copyright = "Copyright 2027 The Quoin Sans Project Authors (https://github.com/MaasAhsan/quoin-sans)"
+    i.openTypeNameLicense = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+    i.openTypeNameLicenseURL = "https://openfontlicense.org"
     i.postscriptUnderlinePosition, i.postscriptUnderlineThickness = -100, 50
     def put(name, z, w, uni=None):
         gl = f.newGlyph(name); gl.width = round(w)
