@@ -1,5 +1,7 @@
 # Quoin Sans
 
+![The word Quoin in large black letters on orange, above sample characters in coloured tiles and the six weights from Light to ExtraBold](docs/showcase.png)
+
 A business sans-serif that is round on one diagonal and square on the other. Curves are round at top left and bottom right, and square at the other two corners. A Turn axis sets how strong that cut is.
 
 ## Fonts
